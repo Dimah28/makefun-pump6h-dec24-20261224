@@ -74,7 +74,7 @@ PROBE_STAKE = 10_000_000
 PROBE_MIN_RESERVES = 1_500_000_000  # 1.5 SOL real reserves
 PROBE_TARGET = 25
 PROBE_HORIZON_SEC = 21_600          # 6 hours
-MAX_PROBES_OPEN = 1
+MAX_PROBES_OPEN = 1                 # one probe round trip at a time
 
 
 class Coin:
