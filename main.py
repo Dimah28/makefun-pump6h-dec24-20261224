@@ -59,7 +59,7 @@ SOL = 1_000_000_000
 
 ELITE_STAKE = 500_000_000           # 0.5 SOL per stampede coin (capped
                                     # by the 1%-of-reserves order limit)
-MIN_BUY = 10_000_000                # 0.01 SOL round-trip minimum
+MIN_BUY = 10_000_000                # 0.01 SOL minimum round trip
 ELITE_MIN_RESERVES = 1 * SOL
 LOOKBACK_SLOTS = 60
 NEED_TRADES = 50
